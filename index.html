@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stars Tidy Home LLC</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f5f7;
+            color: #222;
+            overflow-x: hidden;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(to right, #1e3a8a, #3b82f6);
+            padding: 30px;
+            text-align: center;
+            color: white;
+            animation: fadeDown 1.2s ease-in-out;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 5px;
+            font-size: 18px;
+        }
+
+        /* ANIMATION */
+        @keyframes fadeDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* SECTION */
+        .section {
+            padding: 40px 20px;
+            max-width: 850px;
+            margin: auto;
+            animation: fadeUp 1.2s ease-in-out;
+        }
+
+        .section h2 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        /* SERVICES */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .service-box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .service-box:hover {
+            transform: scale(1.05);
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e3a8a;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Stars Tidy Home LLC</h1>
+        <p>Your trusted home cleaning & care service</p>
+    </header>
+
+    <!-- ABOUT -->
+    <div class="section">
+        <h2>About Us</h2>
+        <p>
+            Stars Tidy Home LLC provides reliable and high-quality home cleaning and care services. 
+            We focus on making your home look spotless, organized, and comfortable for you and your family.
+        </p>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="section">
+        <h2>Our Services</h2>
+
+        <div class="services">
+
+            <div class="service-box">
+                <h3>✨ House Cleaning</h3>
+                <p>Deep cleaning, regular cleaning, move-in/move-out cleaning.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>🌟 Organization</h3>
+                <p>Closets, kitchens, bedrooms, garages, and more.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>🧼 Home Care</h3>
+                <p>Light maintenance, tidying, laundry folding, and surface cleaning.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="section">
+        <h2>Contact Us</h2>
+        <p style="text-align:center;">
+            📞 <strong>720-791-5091</strong><br>
+            📧 starstidyhome@gmail.com<br><br>
+            We respond fast — same-day estimates available!
+        </p>
+    </div>
+
+    <footer>
+        © 2025 Stars Tidy Home LLC — All Rights Reserved
+    </footer>
+
+</body>
+</html>
